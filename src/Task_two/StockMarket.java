@@ -15,7 +15,7 @@ public class StockMarket {
 	//displaymarket
 	public void displayMarket() {
 		 System.out.println("\n========= MARKET DATA =========");
-	        System.out.printf("%-8s %-15s %-10s%n","Symbol","Name","Price");
+	        System.out.printf("%-10s %-15s %-10s%n","Symbol","Name","Price");
 	        System.out.println("--------------------------------");
 	        for (Stock stock : availableStock) {
 	            stock.display(); 
